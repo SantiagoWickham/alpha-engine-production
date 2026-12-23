@@ -1,12 +1,12 @@
 {
   "schema": "ALPHA_ENGINE_MOBILE_MODEL_V1",
   "status": "PASS",
-  "generated_at_utc": "2026-12-22T03:41:11.303238+00:00",
-  "generated_at_ba": "2026-12-22T00:41:11.303238-03:00",
+  "generated_at_utc": "2026-12-23T02:59:19.910993+00:00",
+  "generated_at_ba": "2026-12-22T23:59:19.910993-03:00",
   "trigger": "schedule",
   "classification": "SCHEDULED_WITH_CATCHUP",
-  "run_id": "50963057987",
-  "source_commit": "fec035f531aae68179f87e9818efb521edeffc6d",
+  "run_id": "51230791074",
+  "source_commit": "736628addfe7a9d73202746dee5bdde4a132d171",
   "latest_completed_session": "2026-12-21",
   "new_sessions": 74,
   "seal_id": "46bbbf853561e26625ee3ecbccb6037051556f2f3ca26dcb4e311c165c08d8e9",
@@ -24,7 +24,7 @@
     "parity_max_diff": null,
     "holdout_parity": "CHECK"
   },
-  "contract_sha256": "b452b20ce1a47eaba88923db79bd420358366e95918af9074049bb0f6f2e3e7d",
+  "contract_sha256": "e8f3e2b2ef01b0767caaa100ab9567ff8a60ed7dfded74e71a02d1748880b1e7",
   "targets": [
     {
       "ticker": "STLD",
@@ -100,7 +100,7 @@
     },
     {
       "ticker": "META",
-      "target_weight": 0.031169751305309464,
+      "target_weight": 0.031169751305309475,
       "entry_ok": "True",
       "expected_active": 0.008422187017521463
     },
@@ -190,7 +190,7 @@
     },
     {
       "ticker": "LRCX",
-      "target_weight": 0.005409431561853519,
+      "target_weight": 0.00540943156185352,
       "entry_ok": "True",
       "expected_active": 0.006216876259366239
     },
