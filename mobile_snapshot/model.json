@@ -1,240 +1,246 @@
 {
   "schema": "ALPHA_ENGINE_MOBILE_MODEL_V1",
   "status": "PASS",
-  "generated_at_utc": "2026-12-23T02:59:19.910993+00:00",
-  "generated_at_ba": "2026-12-22T23:59:19.910993-03:00",
+  "generated_at_utc": "2026-12-25T02:57:37.763654+00:00",
+  "generated_at_ba": "2026-12-24T23:57:37.763654-03:00",
   "trigger": "schedule",
   "classification": "SCHEDULED_WITH_CATCHUP",
-  "run_id": "51230791074",
-  "source_commit": "736628addfe7a9d73202746dee5bdde4a132d171",
-  "latest_completed_session": "2026-12-21",
-  "new_sessions": 74,
+  "run_id": "51711280117",
+  "source_commit": "733b510b2058ff56c9510fd2f5815b6c068bd286",
+  "latest_completed_session": "2026-12-24",
+  "new_sessions": 77,
   "seal_id": "46bbbf853561e26625ee3ecbccb6037051556f2f3ca26dcb4e311c165c08d8e9",
   "shadow_only": true,
   "real_orders_sent": false,
   "tuning_performed": false,
   "entry_eligible": 34,
-  "positive_targets": 35,
+  "positive_targets": 36,
   "target_weight_sum": 1.0,
   "forward": {
     "start": "2026-09-04",
-    "latest": "2026-12-21",
+    "latest": "2026-12-24",
     "sessions": "",
     "return": null,
     "parity_max_diff": null,
     "holdout_parity": "CHECK"
   },
-  "contract_sha256": "e8f3e2b2ef01b0767caaa100ab9567ff8a60ed7dfded74e71a02d1748880b1e7",
+  "contract_sha256": "dad445ba0a501d943a3272f72e8af8aa271226be21fd51908c0ca531ec77c690",
   "targets": [
     {
-      "ticker": "STLD",
-      "target_weight": 0.09730444851313196,
+      "ticker": "DOW",
+      "target_weight": 0.10707691963965511,
       "entry_ok": "True",
-      "expected_active": 0.02447663198490945
+      "expected_active": 0.019892375914724307
     },
     {
       "ticker": "MPC",
-      "target_weight": 0.08791552706927094,
+      "target_weight": 0.07059311925887121,
       "entry_ok": "True",
-      "expected_active": 0.025206779356616586
-    },
-    {
-      "ticker": "DOW",
-      "target_weight": 0.07869753928840426,
-      "entry_ok": "True",
-      "expected_active": 0.015290552538115022
-    },
-    {
-      "ticker": "EOG",
-      "target_weight": 0.06275283040053276,
-      "entry_ok": "True",
-      "expected_active": 0.009386451153011644
+      "expected_active": 0.01965990673533092
     },
     {
       "ticker": "VLO",
-      "target_weight": 0.05991371297453019,
+      "target_weight": 0.06892564780049483,
       "entry_ok": "True",
-      "expected_active": 0.017236875013881933
-    },
-    {
-      "ticker": "NUE",
-      "target_weight": 0.05066376738067079,
-      "entry_ok": "True",
-      "expected_active": 0.013471189774345436
-    },
-    {
-      "ticker": "TEAM",
-      "target_weight": 0.04566901116788039,
-      "entry_ok": "True",
-      "expected_active": 0.02476973348060184
-    },
-    {
-      "ticker": "PSX",
-      "target_weight": 0.04544306756787124,
-      "entry_ok": "True",
-      "expected_active": 0.009319019233797283
-    },
-    {
-      "ticker": "VIST",
-      "target_weight": 0.04352383232716861,
-      "entry_ok": "True",
-      "expected_active": 0.012656706099307873
-    },
-    {
-      "ticker": "YPF",
-      "target_weight": 0.042601555300240984,
-      "entry_ok": "True",
-      "expected_active": 0.014035538003228407
+      "expected_active": 0.019252708279816066
     },
     {
       "ticker": "TGT",
-      "target_weight": 0.042256646532753524,
+      "target_weight": 0.06702426887093654,
       "entry_ok": "True",
-      "expected_active": 0.008866307992539775
+      "expected_active": 0.013079493165099267
+    },
+    {
+      "ticker": "EOG",
+      "target_weight": 0.05904316836123112,
+      "entry_ok": "True",
+      "expected_active": 0.008460487989187488
+    },
+    {
+      "ticker": "STLD",
+      "target_weight": 0.056842091695293334,
+      "entry_ok": "True",
+      "expected_active": 0.013751615086015011
     },
     {
       "ticker": "ADSK",
-      "target_weight": 0.03965695781659802,
+      "target_weight": 0.047743320937484235,
       "entry_ok": "True",
-      "expected_active": 0.011514560151961166
+      "expected_active": 0.013465395021816595
     },
     {
-      "ticker": "META",
-      "target_weight": 0.031169751305309475,
+      "ticker": "PSX",
+      "target_weight": 0.04466299526167051,
       "entry_ok": "True",
-      "expected_active": 0.008422187017521463
+      "expected_active": 0.008740848460506436
     },
     {
-      "ticker": "MELI",
-      "target_weight": 0.030449907301873934,
+      "ticker": "TEAM",
+      "target_weight": 0.04414753475860482,
       "entry_ok": "True",
-      "expected_active": 0.011203508344992123
+      "expected_active": 0.023173126882386277
+    },
+    {
+      "ticker": "VIST",
+      "target_weight": 0.03657560259417394,
+      "entry_ok": "True",
+      "expected_active": 0.010668020624213941
     },
     {
       "ticker": "NOW",
-      "target_weight": 0.028075636318692438,
+      "target_weight": 0.03467018984990886,
       "entry_ok": "True",
-      "expected_active": 0.02036129142331541
+      "expected_active": 0.02397589480167473
     },
     {
       "ticker": "OXY",
-      "target_weight": 0.027090532929291887,
+      "target_weight": 0.03205845004265312,
       "entry_ok": "True",
-      "expected_active": 0.00442545761448568
+      "expected_active": 0.005148186305724825
+    },
+    {
+      "ticker": "NUE",
+      "target_weight": 0.03176109419187868,
+      "entry_ok": "True",
+      "expected_active": 0.008342570437048051
+    },
+    {
+      "ticker": "MELI",
+      "target_weight": 0.031045057975429575,
+      "entry_ok": "True",
+      "expected_active": 0.011088749533807675
+    },
+    {
+      "ticker": "META",
+      "target_weight": 0.027633369360783214,
+      "entry_ok": "True",
+      "expected_active": 0.006813446205054074
     },
     {
       "ticker": "PLTR",
-      "target_weight": 0.025634004257308378,
+      "target_weight": 0.027454439183050808,
       "entry_ok": "True",
-      "expected_active": 0.012728675116225207
+      "expected_active": 0.013443979499718341
     },
     {
       "ticker": "MDB",
-      "target_weight": 0.018939523088766477,
+      "target_weight": 0.025969558471454816,
       "entry_ok": "True",
-      "expected_active": 0.02001960903112353
-    },
-    {
-      "ticker": "DDOG",
-      "target_weight": 0.015860972759508613,
-      "entry_ok": "True",
-      "expected_active": 0.014049496176232268
-    },
-    {
-      "ticker": "FCX",
-      "target_weight": 0.015746509889317712,
-      "entry_ok": "True",
-      "expected_active": 0.005840697174030545
+      "expected_active": 0.021072021913173176
     },
     {
       "ticker": "GLOB",
-      "target_weight": 0.01518667406867998,
+      "target_weight": 0.020890637531885616,
       "entry_ok": "True",
-      "expected_active": 0.010802980820073539
+      "expected_active": 0.012414750491554757
     },
     {
-      "ticker": "SLB",
-      "target_weight": 0.014912437850472518,
+      "ticker": "YPF",
+      "target_weight": 0.017246831730656408,
       "entry_ok": "True",
-      "expected_active": 0.00250733425964281
+      "expected_active": 0.005978781025500255
     },
     {
       "ticker": "MU",
-      "target_weight": 0.013026134293026228,
+      "target_weight": 0.015921526572862346,
       "entry_ok": "True",
-      "expected_active": 0.020504913387058697
+      "expected_active": 0.023867455542654497
     },
     {
-      "ticker": "COIN",
-      "target_weight": 0.009821864856968485,
+      "ticker": "DDOG",
+      "target_weight": 0.015243375336539836,
       "entry_ok": "True",
-      "expected_active": 0.00832388778402567
+      "expected_active": 0.013114403264755508
     },
     {
-      "ticker": "FTNT",
-      "target_weight": 0.008358638880156736,
+      "ticker": "FCX",
+      "target_weight": 0.013172559900304534,
       "entry_ok": "True",
-      "expected_active": 0.0066917371493959215
+      "expected_active": 0.004800747103085987
     },
     {
-      "ticker": "ORCL",
-      "target_weight": 0.007686220306465962,
+      "ticker": "NKE",
+      "target_weight": 0.012849505123231228,
       "entry_ok": "True",
-      "expected_active": 0.006333334687910335
+      "expected_active": 0.003737073790560423
     },
     {
       "ticker": "ON",
-      "target_weight": 0.007477294699303382,
+      "target_weight": 0.012137959401872076,
       "entry_ok": "True",
-      "expected_active": 0.006886216390869265
+      "expected_active": 0.01025750850121136
     },
     {
-      "ticker": "LRCX",
-      "target_weight": 0.00540943156185352,
+      "ticker": "FTNT",
+      "target_weight": 0.010891915285701203,
       "entry_ok": "True",
-      "expected_active": 0.006216876259366239
+      "expected_active": 0.008215951890797877
     },
     {
       "ticker": "MCHP",
-      "target_weight": 0.005387170887007389,
+      "target_weight": 0.009671106835872481,
       "entry_ok": "True",
-      "expected_active": 0.004883050765449052
+      "expected_active": 0.008056779072087876
     },
     {
-      "ticker": "INTC",
-      "target_weight": 0.005037804962153995,
-      "entry_ok": "True",
-      "expected_active": 0.00704078233988843
+      "ticker": "SLB",
+      "target_weight": 0.009394981151390517,
+      "entry_ok": "False",
+      "expected_active": 0.0014570075334830823
     },
     {
       "ticker": "CHTR",
-      "target_weight": 0.004983896026150775,
+      "target_weight": 0.008388399960122571,
       "entry_ok": "True",
-      "expected_active": 0.0032431821361284616
+      "expected_active": 0.005166919924333602
+    },
+    {
+      "ticker": "CDNS",
+      "target_weight": 0.008359875718875427,
+      "entry_ok": "True",
+      "expected_active": 0.0038823823971766967
+    },
+    {
+      "ticker": "INTC",
+      "target_weight": 0.008232418792067696,
+      "entry_ok": "True",
+      "expected_active": 0.010661183163062011
     },
     {
       "ticker": "ANET",
-      "target_weight": 0.004794413809371248,
+      "target_weight": 0.007764454293811458,
       "entry_ok": "True",
-      "expected_active": 0.0031919914372390713
+      "expected_active": 0.005080490814528851
+    },
+    {
+      "ticker": "LRCX",
+      "target_weight": 0.005293696389431964,
+      "entry_ok": "True",
+      "expected_active": 0.006081094634132586
     },
     {
       "ticker": "PANW",
-      "target_weight": 0.003822599825432791,
+      "target_weight": 0.004707375175954499,
       "entry_ok": "True",
-      "expected_active": 0.00204766268339151
+      "expected_active": 0.002464485144853893
+    },
+    {
+      "ticker": "CRWD",
+      "target_weight": 0.003735707626016881,
+      "entry_ok": "True",
+      "expected_active": 0.002561997254472135
     },
     {
       "ticker": "KEEL",
-      "target_weight": 0.0036558810260745875,
+      "target_weight": 0.0018849181637731558,
       "entry_ok": "True",
-      "expected_active": 0.010180339202776873
+      "expected_active": 0.00532403536010527
     },
     {
-      "ticker": "GS",
-      "target_weight": 0.00107380275775992,
+      "ticker": "NXPI",
+      "target_weight": 0.000985926756055431,
       "entry_ok": "False",
-      "expected_active": 0.00017458730890807168
+      "expected_active": 0.0005328346167407043
     }
   ]
 }
